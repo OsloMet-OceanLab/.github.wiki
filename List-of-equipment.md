@@ -7,3 +7,8 @@
 - Soldering stations
 - Markforged mark two https://markforged.com/resources/blog/the-mark-two
 - 2 x Ultimaker 2 connect https://ultimaker.com/3d-printers/ultimaker-2-plus-connect
+
+- Water tank indoor - 1.5m diameter, 1m height
+- Water tank outdoor 
+
+- Pioner multi III support boat
